@@ -1,6 +1,6 @@
 from pathlib import Path
 
-COPY = "My smartwatch congratulated me on hitting my cardio goal—all I did was open my banking app."
+COPY = "My smartwatch asked if I'm doing cardio—no, I just opened my banking app."
 
 
 def main() -> None:
